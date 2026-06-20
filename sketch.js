@@ -114,10 +114,10 @@ function draw() {
 	else if (keyIsDown(65) && x1>=0){
 		x5=x5+12
 	}
-	if (keyIsDown(39) && x1<=deviceWidth-90){
+	if (keyIsDown(39) && x1<=deviceWidth-80){
 		x5=x5-12
 	}
-	else if (keyIsDown(68) && x1<=deviceWidth-90){
+	else if (keyIsDown(68) && x1<=deviceWidth-80){
 		x5=x5-12
 	}
 	var d = dist(x, y, x2, y2);
